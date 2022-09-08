@@ -27,6 +27,13 @@ Using this new function for blastx, I made these:
 ![Pink BlastX Basic](https://user-images.githubusercontent.com/99952983/154854142-9ff86f57-b317-4f49-824b-c571e162c8a5.gif) ![Pink BlastX Zedd](https://user-images.githubusercontent.com/99952983/154854143-83b52720-a549-4828-9efd-dcd24e1907af.gif) (Xedd Phantom ^_^)  
 ![Pink BlastX DM](https://user-images.githubusercontent.com/99952983/154854386-bef47a43-2080-4b74-928f-e66eb12d42ff.gif) ![Pink BlastX to Yellow](https://user-images.githubusercontent.com/99952983/154854399-8223cf3e-2f28-4148-8293-378b55c7e795.gif)  
 
+The current version works on,
+BlastX Pink
+Ion Blue
+Prime 1 Yellow
+Gaia Red
+Elderflame Black
+and Protocol Pink 
 
 
 
